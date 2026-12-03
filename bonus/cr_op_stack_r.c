@@ -1,40 +1,39 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_printf_nbr.c                                    :+:      :+:    :+:   */
+/*   cr_op_stack_r.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: nguerrab <nguerrab@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/02 14:02:37 by nguerrab          #+#    #+#             */
-/*   Updated: 2026/11/29 19:11:26 by nguerrab         ###   ########.fr       */
+/*   Created: 2026/12/03 11:17:46 by nguerrab          #+#    #+#             */
+/*   Updated: 2026/12/03 15:51:01 by nguerrab         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "ft_printf.h"
+#include "cr_push_swap.h"
 
-static int	print(long nb, int *c)
+void	cr_ra(t_cr_ctr *s)//valid
 {
-	char	cc;
-	int		n;
-
-	if (nb < 0)
-	{
-		write(2, "-", 1);
-		(*c)++;
-		nb = -nb;
-	}
-	if (nb >= 10)
-		print(nb / 10, c);
-	cc = (nb % 10) + '0';
-	n = write(2, &cc, 1);
-	(*c)++;
-	return (n);
+	cr_stack_shift_up(s->a);
 }
 
-int	ft_printf_nbr(int n, int *c)
+void	cr_rb(t_cr_ctr *s)//valid
 {
-	long	nb;
+	cr_stack_shift_up(s->b);
+}
 
-	nb = (long)n;
-	return (print(nb, c));
+void	cr_rr(t_cr_ctr *s)//valid
+{
+	cr_stack_shift_up(s->a);
+	cr_stack_shift_up(s->b);
+}
+
+void	cr_rra(t_cr_ctr *s)//valid
+{
+	cr_stack_shift_down(s->a);
+}
+
+void	cr_rrb(t_cr_ctr *s)//valid
+{
+	cr_stack_shift_down(s->b);
 }

@@ -6,15 +6,15 @@
 #    By: nguerrab <nguerrab@student.1337.ma>        +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/10/23 14:00:29 by nguerrab          #+#    #+#              #
-#    Updated: 2026/12/03 09:52:41 by nguerrab         ###   ########.fr        #
+#    Updated: 2026/12/03 14:47:54 by nguerrab         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-NAME = push_swap.a
+NAME = checker
 CC = cc
 FLAGS = -Wall -Wextra -Werror
 
-SRC = chunk_sort.c radix_sort_lsd.c select_sort.c ft_manita.c ft_printf.c ft_printf_char.c ft_printf_float.c ft_printf_nbr.c ft_printf_str.c disorder.c push_swap.c bench.c bench_U.c chunk_U.c main_U2.c main_U3.c main_U.c op_stack.c op_stack_r.c small_input_handler.c stack_U2.c stack_U.c
+SRC = checker.c cr_main.c cr_main_U3.c cr_main_U.c cr_op_stack.c cr_op_stack_r.c cr_stack_U2.c cr_stack_U.c get_next_line.c get_next_line_utils.c
 OBJC = $(SRC:%.c=%.o)
 
 .PHONY: clean
@@ -24,12 +24,12 @@ clean:
 	rm -f $(OBJC)
 
 fclean:	clean
-	rm -rf push_swap.a
+	rm -rf push_swap
 
 re: fclean all
 
 $(NAME): $(OBJC)
-	ar rcs $(NAME) $(OBJC)
+	$(CC) $(FLAGS) $(OBJC) -o $(NAME)
  
 %.o: %.c push_swap.h
 	$(CC) $(FLAGS) -c $< -o $@
