@@ -6,7 +6,7 @@
 /*   By: nguerrab <nguerrab@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 11:37:22 by nguerrab          #+#    #+#             */
-/*   Updated: 2026/12/03 15:43:30 by nguerrab         ###   ########.fr       */
+/*   Updated: 2026/12/03 16:16:49 by nguerrab         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,11 +34,12 @@ typedef struct s_cr_ctr
 
 int		cr_isallnum(char *av);
 int		cr_isnum(char *av);
-int		cr_repeyition(t_cr_ctr *s, int n, int *i);
+int		cr_repetition(t_cr_ctr *s, int n, int *i);
 int		cr_valid_add(char *av, t_cr_ctr *s, int *i);
 int		cr_stack_is_sorted(t_cr_ctr *s);
 int		cr_strlen(char *str);
 int		cr_memcmp(void *s1, void *s2, int n);
+void	checker(t_cr_ctr *s);
 void	cr_pa(t_cr_ctr *s);
 void	cr_pb(t_cr_ctr *s);
 void	cr_sa(t_cr_ctr *s);

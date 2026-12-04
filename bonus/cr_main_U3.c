@@ -10,7 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "cr_push_swap.h" 
+#include "../header/cr_push_swap.h" 
 
 static	void	skip_spaces(char *str, int *i)
 {

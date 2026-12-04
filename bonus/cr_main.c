@@ -6,11 +6,11 @@
 /*   By: nguerrab <nguerrab@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 11:17:19 by nguerrab          #+#    #+#             */
-/*   Updated: 2026/12/03 15:47:51 by nguerrab         ###   ########.fr       */
+/*   Updated: 2026/12/03 16:14:42 by nguerrab         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "cr_push_swap.h"
+#include "../header/cr_push_swap.h"
 
 static	void	find(char *av, int *c)
 {
@@ -73,6 +73,7 @@ int	main(int argc, char **argv)
 
 	s = NULL;
 	i = 1;
+	c = 0;
 	if (argc < 2)
 		return (0);
 	while (i < argc)
@@ -81,7 +82,7 @@ int	main(int argc, char **argv)
 		i++;
 	}
 	if (c == 0)
-		error();
+		cr_error();
 	s = cr_ctr_int(c);
 	check_input(argc, argv, s);
 	checker(s);

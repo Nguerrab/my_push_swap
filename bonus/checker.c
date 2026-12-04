@@ -6,11 +6,11 @@
 /*   By: nguerrab <nguerrab@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 14:09:44 by nguerrab          #+#    #+#             */
-/*   Updated: 2026/12/03 15:58:12 by nguerrab         ###   ########.fr       */
+/*   Updated: 2026/12/03 16:24:11 by nguerrab         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "cr_push_swap.h"
+#include "../header/cr_push_swap.h"
 
 int	cr_strlen(char *str)
 {
@@ -78,14 +78,14 @@ void	checker(t_cr_ctr *s)
 	char	*op;
 
 	op = get_next_line(0);
-	while(!op)
+	while(op)
 	{
 		stor_op(op, s);
 		free(op);
 		op = get_next_line(0);
 	}
-	if (cr_stack_is_sorted(s))
-		write(1, "OK", 2);
+	if (cr_stack_is_sorted(s) && s->b->size == 0)
+		write(1, "OK\n", 3);
 	else
-		write(1, "KO", 2);
+		write(1, "KO\n", 3);
 }

@@ -6,11 +6,11 @@
 /*   By: nguerrab <nguerrab@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 14:13:49 by nguerrab          #+#    #+#             */
-/*   Updated: 2026/12/03 14:14:02 by nguerrab         ###   ########.fr       */
+/*   Updated: 2026/12/03 16:33:35 by nguerrab         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "get_next_line.h"
+#include "../header/get_next_line.h"
 
 static	size_t	ft_len(char *str)
 {
@@ -68,8 +68,10 @@ static	char	*ft_extract(char **buf)
 	int		n;
 
 	n = ft_len(*buf);
-	line = ft_substr(*buf, 0, n + 1);
-	tmp = ft_substr(*buf, n + 1, ft_strlen(*buf));
+	line = ft_substr(*buf, 0, n);
+	if ((*buf)[n] == '\n')
+		n++;
+	tmp = ft_substr(*buf, n, ft_strlen(*buf));
 	free(*buf);
 	*buf = tmp;
 	if (line == NULL || tmp == NULL)

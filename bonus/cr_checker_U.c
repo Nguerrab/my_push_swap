@@ -1,0 +1,53 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   cr_checker_U.c                                     :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: nguerrab <nguerrab@student.1337.ma>        +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/03 16:19:25 by nguerrab          #+#    #+#             */
+/*   Updated: 2026/12/03 16:20:31 by nguerrab         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "../header/cr_push_swap.h"
+
+static	char	*help_sub(size_t st, char const *s, size_t len)
+{
+	size_t	i;
+	size_t	over;
+	char	*result;
+
+	i = 0;
+	over = ft_strlen(s) - st;
+	if (len < over)
+		over = len;
+	result = malloc(over + 1);
+	if (result == NULL)
+		return (NULL);
+	while (i < over)
+	{
+		result[i] = s[st + i];
+		i++;
+	}
+	result[i] = '\0';
+	return (result);
+}
+
+char	*ft_substr(char const *s, unsigned int start, size_t len)
+{
+	size_t	st;
+	char	*result;
+
+	st = (size_t)start;
+	if (st > ft_strlen(s))
+	{
+		result = malloc(1);
+		if (result != NULL)
+			result[0] = '\0';
+		return (result);
+	}
+	result = help_sub(st, s, len);
+	return (result);
+}
+

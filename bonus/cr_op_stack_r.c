@@ -10,7 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "cr_push_swap.h"
+#include "../header/cr_push_swap.h"
 
 void	cr_ra(t_cr_ctr *s)//valid
 {
