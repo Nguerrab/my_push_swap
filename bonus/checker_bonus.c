@@ -1,16 +1,16 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   checker.c                                          :+:      :+:    :+:   */
+/*   checker_bonus.c                                    :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: nguerrab <nguerrab@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 14:09:44 by nguerrab          #+#    #+#             */
-/*   Updated: 2026/12/03 16:24:11 by nguerrab         ###   ########.fr       */
+/*   Updated: 2026/12/04 16:12:03 by nguerrab         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../header/cr_push_swap.h"
+#include "../header/push_swap_bonus.h"
 
 int	cr_strlen(char *str)
 {
@@ -70,7 +70,6 @@ static	void	stor_op(char *op, t_cr_ctr *s)
 		cr_rrr(s);
 	else
 		cr_error();
-
 }
 
 void	checker(t_cr_ctr *s)
@@ -78,7 +77,7 @@ void	checker(t_cr_ctr *s)
 	char	*op;
 
 	op = get_next_line(0);
-	while(op)
+	while (op)
 	{
 		stor_op(op, s);
 		free(op);

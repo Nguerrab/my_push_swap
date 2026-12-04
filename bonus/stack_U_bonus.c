@@ -10,7 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../header/cr_push_swap.h"
+#include "../header/push_swap_bonus.h"
 
 t_cr_ctr	*cr_ctr_int(int cap)//*
 {

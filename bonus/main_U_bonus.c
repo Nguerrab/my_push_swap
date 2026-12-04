@@ -10,7 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../header/cr_push_swap.h"
+#include "../header/push_swap_bonus.h"
 
 int	cr_isallnum(char *av)
 {

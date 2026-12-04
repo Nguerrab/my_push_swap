@@ -1,16 +1,16 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   cr_main.c                                          :+:      :+:    :+:   */
+/*   main_bonus.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: nguerrab <nguerrab@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 11:17:19 by nguerrab          #+#    #+#             */
-/*   Updated: 2026/12/03 16:14:42 by nguerrab         ###   ########.fr       */
+/*   Updated: 2026/12/04 16:12:31 by nguerrab         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../header/cr_push_swap.h"
+#include "../header/push_swap_bonus.h"
 
 static	void	find(char *av, int *c)
 {
@@ -68,8 +68,8 @@ static	void	check_input(int ac, char **av, t_cr_ctr *s)
 int	main(int argc, char **argv)
 {
 	t_cr_ctr	*s;
-	int		c;
-	int		i;
+	int			c;
+	int			i;
 
 	s = NULL;
 	i = 1;

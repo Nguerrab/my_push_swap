@@ -10,7 +10,7 @@
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "../header/get_next_line.h"
+#include "../header/get_next_line_bonus.h"
 
 static	size_t	ft_len(char *str)
 {
